@@ -1,0 +1,148 @@
+.auth-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef4ff, #f8faff);
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.auth-card {
+  width: 400px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+/* Rocket */
+.auth-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #eff6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+/* FIXED HEADING */
+.auth-card h1 {
+  display: block;
+  width: 100%;
+  margin: 0 0 10px 0;
+  padding: 0;
+  text-align: center;
+  color: #172554;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+
+/* Subtitle */
+.auth-card > p {
+  display: block;
+  width: 100%;
+  margin: 0 0 30px 0;
+  padding: 0;
+  text-align: center;
+  color: #64748b;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+/* Form */
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.auth-card label {
+  margin-bottom: 7px;
+  color: #334155;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 13px 15px;
+  margin-bottom: 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.auth-card input:focus {
+  border-color: #2563eb;
+}
+
+/* Login Button */
+.auth-card form button {
+  width: 100%;
+  margin-top: 5px;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-card form button:hover {
+  background: #1d4ed8;
+}
+
+/* Footer */
+.auth-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  margin-top: 25px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.signup-link {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .auth-card {
+    width: 100%;
+    padding: 30px 25px;
+  }
+
+  .auth-card h1 {
+    font-size: 34px;
+    white-space: normal;
+  }
+
+  .auth-card > p {
+    font-size: 17px;
+  }
+}

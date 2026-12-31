@@ -1,0 +1,203 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   HOME CONTAINER
+========================= */
+
+.home-container {
+  position: relative;
+  width: 100%;
+  max-width: 1536px;
+  margin: 0 auto;
+  line-height: 0;
+}
+
+.home-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+}
+
+/* =========================
+   INVISIBLE CLICK AREAS
+========================= */
+
+.click-area {
+  position: absolute;
+  display: block;
+  padding: 0;
+  margin: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 20;
+}
+
+/* Remove ALL visible effects */
+
+.click-area:hover,
+.click-area:focus,
+.click-area:active {
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+/* =========================
+   TOP NAVIGATION
+========================= */
+
+.home-btn {
+  top: 2.5%;
+  left: 33.5%;
+  width: 5%;
+  height: 5%;
+}
+
+.features-btn {
+  top: 2.5%;
+  left: 40%;
+  width: 7%;
+  height: 5%;
+}
+
+.how-btn {
+  top: 2.5%;
+  left: 47%;
+  width: 9%;
+  height: 5%;
+}
+
+.about-btn {
+  top: 2.5%;
+  left: 56.5%;
+  width: 6%;
+  height: 5%;
+}
+
+.contact-btn {
+  top: 2.5%;
+  left: 64%;
+  width: 6%;
+  height: 5%;
+}
+
+.login-btn {
+  top: 2%;
+  left: 76.5%;
+  width: 8%;
+  height: 6%;
+}
+
+.getstarted-btn {
+  top: 2%;
+  left: 85.5%;
+  width: 9%;
+  height: 6%;
+}
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+/* Start Your Journey */
+
+.journey-btn {
+  top: 47.5%;
+  left: 3.8%;
+  width: 16.5%;
+  height: 7%;
+}
+
+/* Watch Demo */
+
+.demo-btn {
+  top: 47.5%;
+  left: 21.3%;
+  width: 13%;
+  height: 7%;
+}
+
+/* =========================
+   HOW SKILLBRIDGE WORKS
+========================= */
+
+.home-career-card {
+  top: 79.5%;
+  left: 4%;
+  width: 21%;
+  height: 15%;
+}
+
+.home-skills-card {
+  top: 79.5%;
+  left: 27%;
+  width: 21%;
+  height: 15%;
+}
+
+.home-gap-card {
+  top: 79.5%;
+  left: 50%;
+  width: 21%;
+  height: 15%;
+}
+
+.home-progress-card {
+  top: 79.5%;
+  left: 73%;
+  width: 21%;
+  height: 15%;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .home-container {
+    width: 100%;
+  }
+
+  .click-area {
+    cursor: pointer;
+  }
+
+  .journey-btn {
+    top: 47.5%;
+    left: 3.8%;
+    width: 17%;
+    height: 7%;
+  }
+
+  .demo-btn {
+    top: 47.5%;
+    left: 21.3%;
+    width: 13.5%;
+    height: 7%;
+  }
+}

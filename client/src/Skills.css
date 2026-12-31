@@ -1,0 +1,229 @@
+/* =========================
+   SKILLS PAGE
+========================= */
+
+.skills-page {
+  min-height: 100vh;
+  padding: 50px 7%;
+  background: linear-gradient(135deg, #f5f7ff, #eef4ff);
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.skills-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.skills-header h1 {
+  font-size: 40px;
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.skills-header p {
+  font-size: 17px;
+  color: #64748b;
+  margin-bottom: 18px;
+}
+
+.selected-career {
+  display: inline-block;
+  padding: 10px 22px;
+  background: white;
+  border-radius: 25px;
+  color: #475569;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.selected-career strong {
+  color: #2563eb;
+}
+
+/* =========================
+   SKILLS CONTAINER
+========================= */
+
+.skills-container {
+  max-width: 1000px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* =========================
+   SKILL CARD
+========================= */
+
+.skill-card {
+  position: relative;
+
+  background: white;
+  border: 2px solid transparent;
+
+  border-radius: 18px;
+
+  padding: 28px 20px;
+
+  min-height: 170px;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+
+  transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+
+  border-color: #bfdbfe;
+
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.14);
+}
+
+/* =========================
+   CHECKBOX
+========================= */
+
+.skill-checkbox {
+  width: 30px;
+  height: 30px;
+
+  margin: 0 auto 15px;
+
+  border-radius: 50%;
+
+  border: 2px solid #cbd5e1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  font-size: 17px;
+  font-weight: bold;
+}
+
+/* =========================
+   SKILL TITLE
+========================= */
+
+.skill-card h2 {
+  margin: 0 0 8px;
+
+  color: #172554;
+
+  font-size: 21px;
+}
+
+/* =========================
+   SKILL DESCRIPTION
+========================= */
+
+.skill-card p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+/* =========================
+   SELECTED SKILL
+========================= */
+
+.skill-card.selected {
+  border-color: #2563eb;
+
+  background: #f8fbff;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.18);
+}
+
+.skill-card.selected .skill-checkbox {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.skill-card.selected p {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+/* =========================
+   CONTINUE BUTTON
+========================= */
+
+.skills-continue-btn {
+  display: block;
+
+  margin: 40px auto 10px;
+
+  padding: 14px 35px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #172554;
+  color: white;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.skills-continue-btn:hover {
+  background: #2563eb;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
+}
+
+.skills-continue-btn:active {
+  transform: scale(0.97);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+  .skills-page {
+    padding: 35px 20px;
+  }
+
+  .skills-header h1 {
+    font-size: 30px;
+  }
+
+  .skills-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    min-height: 150px;
+  }
+}

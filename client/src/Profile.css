@@ -1,0 +1,338 @@
+/* ============================= */
+/* PROFILE PAGE */
+/* ============================= */
+
+.profile-page {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: #f5f7fb;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* ============================= */
+/* PROFILE CARD */
+/* ============================= */
+
+.profile-card {
+  width: 100%;
+  max-width: 520px;
+  background: white;
+
+  padding: 40px;
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+
+  animation: profileAppear 0.4s ease;
+}
+
+
+/* ============================= */
+/* PROFILE ICON */
+/* ============================= */
+
+.profile-icon {
+  width: 90px;
+  height: 90px;
+
+  margin: 0 auto 20px;
+
+  background: #eef2ff;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 45px;
+
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.12);
+}
+
+
+/* ============================= */
+/* PROFILE TITLE */
+/* ============================= */
+
+.profile-card h1 {
+  margin: 0 0 30px;
+
+  font-size: 30px;
+
+  color: #111827;
+}
+
+
+/* ============================= */
+/* PROFILE INFORMATION */
+/* ============================= */
+
+.profile-info {
+  background: #f9fafb;
+
+  padding: 22px;
+
+  border-radius: 14px;
+
+  margin-bottom: 25px;
+}
+
+
+/* Each row */
+
+.profile-row {
+  display: flex;
+
+  align-items: center;
+
+  text-align: left;
+
+  padding: 13px 0;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  gap: 12px;
+}
+
+
+/* Remove border from last row */
+
+.profile-row:last-child {
+  border-bottom: none;
+}
+
+
+/* Label */
+
+.profile-row strong {
+  min-width: 80px;
+
+  color: #374151;
+
+  font-size: 15px;
+}
+
+
+/* Value */
+
+.profile-row span {
+  color: #6b7280;
+
+  font-size: 15px;
+
+  word-break: break-word;
+}
+
+
+/* ============================= */
+/* YOUR SKILLS */
+/* ============================= */
+
+.profile-skills {
+  margin-top: 25px;
+
+  margin-bottom: 30px;
+}
+
+
+.profile-skills h3 {
+  margin: 0 0 18px;
+
+  font-size: 21px;
+
+  color: #374151;
+}
+
+
+/* Skills container */
+
+.skills-list {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 10px;
+}
+
+
+/* Individual skill */
+
+.skill-tag {
+  background: #e0ecff;
+
+  color: #2563eb;
+
+  padding: 9px 15px;
+
+  border-radius: 20px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+
+/* ============================= */
+/* PROFILE BUTTONS */
+/* ============================= */
+
+.profile-buttons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 10px;
+}
+
+
+/* ============================= */
+/* BACK BUTTON */
+/* ============================= */
+
+.profile-back-btn {
+  border: none;
+
+  background: #2563eb;
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+.profile-back-btn:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 12px rgba(37, 99, 235, 0.20);
+}
+
+
+/* ============================= */
+/* LOGOUT BUTTON */
+/* ============================= */
+
+.profile-logout-btn {
+  border: none;
+
+  background: #ef4444;
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+.profile-logout-btn:hover {
+  background: #dc2626;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 12px rgba(239, 68, 68, 0.20);
+}
+
+
+/* ============================= */
+/* LOADING / EMPTY PROFILE */
+/* ============================= */
+
+.profile-card h2 {
+  color: #374151;
+
+  margin: 0;
+}
+
+
+/* ============================= */
+/* ANIMATION */
+/* ============================= */
+
+@keyframes profileAppear {
+  from {
+    opacity: 0;
+
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+  .profile-page {
+    padding: 30px 15px;
+  }
+
+  .profile-card {
+    padding: 30px 20px;
+  }
+
+  .profile-card h1 {
+    font-size: 26px;
+  }
+
+  .profile-row {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 5px;
+  }
+
+  .profile-row strong {
+    min-width: auto;
+  }
+
+  .profile-buttons {
+    flex-direction: column;
+  }
+
+  .profile-back-btn,
+  .profile-logout-btn {
+    width: 100%;
+  }
+
+}
